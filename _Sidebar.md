@@ -1,2 +1,2 @@
 ## Zhao's Notes
-* [Median of Two Sorted Arrays](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+* [Median of Two Sorted Arrays](https://github.com/Peter-Huang0623/LeetCodeRepo/wiki/Median-of-two-sorted-arrays)
